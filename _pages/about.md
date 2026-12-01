@@ -23,6 +23,8 @@ service: true
 
 I am a [Schmidt AI in Science](https://midas.umich.edu/training/postdoctoral-programs/schmidt-ai-in-science-postdoctoral-fellowship/) Fellow at the [University of Michigan Ann Arbor](https://umich.edu/), hosted by the [Michigan Institute for Data & AI in Society (MIDAS)](https://midas.umich.edu/). I work with Professor [Xinyu Wang](http://web.eecs.umich.edu/~xwangsd), Professor [Alex Gorodetsky](https://aero.engin.umich.edu/people/gorodetsky-alex/), and Professor [Brian Kiedrowski](https://ners.engin.umich.edu/people/kiedrowski-brian/). I earned my Ph.D. from the [University of California San Diego](https://www.ucsd.edu) under the supervision of Professor [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova), and my bachelor's degree in software engineering from [Shanghai Jiao Tong University](https://www.sjtu.edu.cn).
 
-My research focuses on **accelerating computational science** — building tools that let scientists express, discover, and optimize the programs behind their experiments. As part of the broader **AI for science** effort, I combine program synthesis, program optimization, and deep learning to automate the tedious and error-prone parts of scientific software, so researchers can move from idea to result faster and with more confidence.
+My research aims to **automate the construction of efficient, reliable software for scientific discovery** by combining **abstract representations and AI reasoning**. I study three connected challenges: representing large scientific data efficiently, constructing trustworthy computational workflows, and coordinating their execution on computing clusters.
 
-**Research interests**: program synthesis, program optimization, tensor network methods, kernel optimization, AI for science
+**Research interests**: program synthesis, scientific computing, tensor networks, trustworthy workflows, resource-aware scheduling, AI for science
+
+[Research vision]({{ '/statements/' | relative_url }})

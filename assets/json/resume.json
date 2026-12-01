@@ -51,6 +51,12 @@
   ],
   "publications": [
     {
+      "name": "Eviction as a Scheduling Decision in LLM Inference",
+      "publisher": "NeurIPS MLxOR 2026",
+      "releaseDate": "2026",
+      "authors": "Liu, Xinyu and Guo, Zheng"
+    },
+    {
       "name": "Hierarchical search of tree tensor networks for high-dimensional data",
       "publisher": "Journal of Computational Physics 2026",
       "releaseDate": "2026-06",
@@ -72,7 +78,7 @@
       "authors": "Peng, Jingjia and Qiu, Yiming and Kon, Patrick Tser Jern and Zhao, Pinhan and Huang, Yibo and Guo, Zheng and Wang, Xinyu and Chen, Ang"
     },
     {
-      "name": "Tensor Network Structure Search Via Canonical Dimension Tree Enumeration",
+      "name": "Tensor Network Structure Search with Program Synthesis",
       "publisher": "arXiv 2025",
       "releaseDate": "2025-02",
       "url": "https://arxiv.org/abs/2502.02711",
@@ -114,7 +120,7 @@
       "url": "https://eecs.engin.umich.edu/",
       "startDate": "2024-07-08",
       "endDate": "",
-      "summary": "Mentored by Professors Xinyu Wang, Alex Gorodetsky, and Brian Kiedrowski, working on accelerating computational science (AI for science)."
+      "summary": "Mentored by Professors Xinyu Wang, Alex Gorodetsky, and Brian Kiedrowski, developing efficient, reliable scientific software through abstract representations and AI reasoning."
     },
     {
       "name": "Google Inc.",
@@ -135,7 +141,7 @@
   ],
   "teaching": [
     {
-      "course": "EECS 481: Software Engineering",
+      "course": "EECS 498-019: Automated Programming",
       "role": "Co-Instructor",
       "institution": "University of Michigan, Ann Arbor",
       "url": "https://web.eecs.umich.edu/~xwangsd/courses/w26/index.html",
@@ -152,7 +158,7 @@
       "course": "CSE 130: Programming Languages",
       "role": "Teaching Assistant",
       "institution": "University of California San Diego",
-      "term": "2020 – 2023"
+      "term": "2020 \u2013 2023"
     },
     {
       "course": "CSE 291: Program Synthesis",

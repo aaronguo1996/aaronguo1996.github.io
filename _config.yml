@@ -8,12 +8,12 @@ middle_name:
 last_name: Guo
 email: zhgguo@umich.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Zheng Guo develops efficient, reliable scientific software through abstract representations and AI reasoning, spanning tensor networks, workflow synthesis, and memory-aware scheduling.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Zheng Guo, program synthesis, scientific computing, tensor networks, abstract representations, AI for science, memory-aware scheduling
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

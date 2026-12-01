@@ -1,7 +1,27 @@
-- title: "APIphany: Type-Directed Program Synthesis for RESTful APIs"
-  event: PLDI'22
-  location: San Diego, USA
+- title: "Eviction as a Scheduling Decision in LLM Inference"
+  kind: poster
+  event: MLxOR
+  location: Atlanta
+  date: Dec 2026
+  scheduled_month: "2026-12"
 
-- title: "Hoogle+: Program Synthesis by Type-Guided Abstraction Refinement"
-  event: POPL'20
-  location: New Orleans, USA
+- title: "Hierarchical Search of Tensor Network Structures"
+  event: MDS
+  location: Salt Lake City
+  date: Nov 2026
+
+- title: "APIphany: Type-Directed Program Synthesis for RESTful APIs"
+  event: PLDI
+  location: San Diego
+  date: Jun 2022
+
+- title: "Program Synthesis by Type-Guided Abstraction Refinement"
+  event: POPL
+  location: New Orleans
+  date: Jan 2020
+
+- title: "Speeding up Type-Driven Program Synthesis with Polymorphic Succinct Types"
+  kind: poster
+  event: ICFP
+  location: St. Louis
+  date: Sept 2018

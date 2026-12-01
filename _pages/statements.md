@@ -1,38 +1,32 @@
 ---
 layout: page
-title: statements
+title: research vision
 permalink: /statements/
-description: Research, teaching, and diversity statements.
+description: Efficient, reliable scientific software through abstract representations and AI reasoning.
 nav: false
 nav_order: 4
-toc:
-  sidebar: left
 ---
 
-<div class="alert alert-info" role="alert" style="border-radius: 8px;">
-  <i class="fa-solid fa-circle-info"></i>&nbsp; <strong>Job market materials.</strong> My statements are below. PDF versions can be linked here once finalized. Contact me at <a href="mailto:zhgguo@umich.edu" class="alert-link">zhgguo@umich.edu</a> for the latest copies.
-</div>
+My research brings together abstract representations and AI reasoning to help automate the construction of scientific software. The goal is to make complex simulations easier to build, more trustworthy, and more efficient to run.
 
-## Research Statement
+{% include research_overview.liquid %}
 
-_[Placeholder — add your research statement here.]_
+## Efficient data structures and algorithms
 
-A short summary of your research vision on accelerating computational science as part of AI for science: the problems you work on, your approach (program synthesis, program optimization, and machine learning), key results, and where you plan to take this next.
+High-fidelity simulations require large amounts of data and computation. I study compact representations and algorithms that operate on them. The challenge is to reduce computational cost while preserving the accuracy needed for scientific discovery.
 
-To attach a PDF later, place it in `assets/pdf/` and add a download link here.
+{% include research_questions.liquid direction="representations" %}
 
----
+## Trustworthy scientific workflow automation
 
-## Teaching Statement
+Scientific workflows combine tools with different physical assumptions, interfaces, and numerical behavior. I study how AI and program synthesis can help assemble these components and reason about their compatibility. Ensuring correctness, diagnosing errors, and understanding numerical accuracy remain central challenges.
 
-_[Placeholder — add your teaching statement here.]_
+{% include research_questions.liquid direction="workflows" %}
 
-Your teaching philosophy, experience, and the courses you are prepared to teach.
+## Scalable execution
 
----
+Workflows that combine numerical solvers and AI models must share limited computing resources. I study how to coordinate their execution under changing workloads and memory demands. The challenge is to account for dependencies, data movement, and heterogeneous hardware while making effective use of available resources.
 
-## Diversity Statement
+{% include research_questions.liquid direction="execution" %}
 
-_[Placeholder — add your diversity statement here.]_
-
-Your perspective on and contributions to diversity, equity, and inclusion in research and teaching.
+These directions are closely connected: data representations influence how computations can be parallelized, and execution constraints shape which algorithms are practical. Together, they support a longer-term vision of automated, reliable scientific computing.

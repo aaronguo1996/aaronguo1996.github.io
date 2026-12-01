@@ -16,7 +16,7 @@ layout: default
 
   <article>
     <div class="row mb-5">
-      <div class="col-8">
+      <div class="col-12 col-sm-8">
         {{ content }}
       </div>
       {% if page.profile %}
@@ -75,18 +75,21 @@ layout: default
     <!-- Projects -->
     {% if page.projects_preview %}
       <h2 class="mt-5">
-        <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Projects</a>
+        <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Research</a>
       </h2>
-      {% assign project_categories = 'active,previous' | split: ',' %}
+      {% include research_overview.liquid %}
+      {% assign project_categories = 'active,foundations' | split: ',' %}
       {% for category in project_categories %}
         {% assign cat_count = site.projects | where: 'category', category | size %}
         {% if cat_count == 0 %}{% continue %}{% endif %}
         {% assign cat_projects = site.projects | where: 'category', category | sort: 'importance' %}
-        <h3 class="project-category mt-4 mb-3">{{ category }}</h3>
+        <h3 class="project-category mt-4 mb-3">
+          {% if category == 'active' %}Research directions{% else %}Foundations in program synthesis{% endif %}
+        </h3>
         {% for project in cat_projects %}
           <div class="project-item mb-4">
-            <p class="mb-1" style="font-weight: 500;">{{ project.title }}</p>
-            <p class="mb-2">{{ project.content }}</p>
+            <h4 class="h5 mb-2">{{ project.title }}</h4>
+            <div class="mb-2">{{ project.content }}</div>
             {% if project.papers %}
               <p class="mb-0" style="font-size: 0.9rem;">
                 <span style="font-weight: 500;">Relevant publications:</span>
@@ -109,7 +112,7 @@ layout: default
 
     <!-- Talks -->
     {% if page.talks %}
-      <h2 class="mt-5">Talks</h2>
+      <h2 class="mt-5">Talks and presentations</h2>
       {%- include talks.liquid %}
     {% endif %}
 

@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research and software projects on accelerating computational science.
+description: Efficient scientific software through abstract representations and AI reasoning.
 nav: false
 nav_order: 3
-display_categories: [active, previous]
+display_categories: [active, foundations]
 horizontal: false
 ---
 
