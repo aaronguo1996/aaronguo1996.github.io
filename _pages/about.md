@@ -26,5 +26,3 @@ I am a [Schmidt AI in Science](https://midas.umich.edu/training/postdoctoral-pro
 My research aims to **automate the construction of efficient, reliable software for scientific discovery** by combining **abstract representations and AI reasoning**. I study three connected challenges: representing large scientific data efficiently, constructing trustworthy computational workflows, and coordinating their execution on computing clusters.
 
 **Research interests**: program synthesis, scientific computing, tensor networks, trustworthy workflows, resource-aware scheduling, AI for science
-
-[Research vision]({{ '/statements/' | relative_url }})

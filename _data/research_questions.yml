@@ -1,6 +1,9 @@
 representations:
+  number: 1
   driving: "How can we design data structures and algorithms that reduce the memory and computational costs of high-fidelity simulations?"
 workflows:
+  number: 2
   driving: "How can we automate the construction of scientific workflows that are correct and numerically trustworthy?"
 execution:
+  number: 3
   driving: "How can we execute workflows that combine numerical solvers and AI models efficiently and at scale under limited computing resources?"

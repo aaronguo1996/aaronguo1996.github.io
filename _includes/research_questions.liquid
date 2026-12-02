@@ -1,2 +1,9 @@
 {% assign questions = site.data.research_questions[include.direction] %}
-<p class="driving-question"><strong>Driving research question:</strong> {{ questions.driving | escape }}</p>
+{% assign heading = include.heading | default: 'h2' %}
+<div class="research-topic-heading">
+  <p class="driving-question-label">{{ questions.number }}</p>
+  <div>
+    <{{ heading }} class="research-topic-title">{{ include.title | escape }}</{{ heading }}>
+    <p class="driving-question">{{ questions.driving | escape }}</p>
+  </div>
+</div>

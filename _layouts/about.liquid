@@ -15,7 +15,7 @@ layout: default
   </header>
 
   <article>
-    <div class="row mb-5">
+    <div class="row mb-2">
       <div class="col-12 col-sm-8">
         {{ content }}
       </div>
@@ -87,11 +87,15 @@ layout: default
           {% if category == 'active' %}Research directions{% else %}Foundations in program synthesis{% endif %}
         </h3>
         {% for project in cat_projects %}
-          <div class="project-item mb-4">
-            <h4 class="h5 mb-2">{{ project.title }}</h4>
-            <div class="mb-2">{{ project.content }}</div>
+          <div class="project-item mb-4{% if project.research_direction %} research-direction{% endif %}">
+            {% if project.research_direction %}
+              {% include research_questions.liquid direction=project.research_direction title=project.title heading="h4" %}
+            {% else %}
+              <h4 class="h5 mb-2">{{ project.title }}</h4>
+            {% endif %}
+            <div class="project-description mb-2">{{ project.content }}</div>
             {% if project.papers %}
-              <p class="mb-0" style="font-size: 0.9rem;">
+              <p class="project-publications mb-0" style="font-size: 0.9rem;">
                 <span style="font-weight: 500;">Relevant publications:</span>
                 {% for paper in project.papers %}
                   <a href="{{ paper.url }}" title="Paper">{{ paper.title }}</a>

@@ -35,6 +35,30 @@ h6,
   font-weight: 700;
 }
 
+// Avoid isolated final words while preserving natural paragraph widths.
+.post {
+  p,
+  li,
+  figcaption,
+  .publications .title,
+  .publications .author,
+  .publications .periodical {
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .project-item p,
+  .driving-question,
+  figcaption {
+    text-wrap: balance;
+  }
+}
+
 // Section headers on the home page: subtle accent underline.
 .post > article > h2 {
   padding-bottom: 0.3rem;
@@ -110,7 +134,88 @@ a {
   border-bottom: none;
 }
 
-// Driving research questions.
-.driving-question {
-  margin-top: 1rem;
+// Large numerals span the title and question; descriptions stay full width.
+.research-topic-heading {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+
+  .driving-question-label {
+    margin: 0;
+    font-size: 4.5rem;
+    line-height: 0.8;
+    font-weight: 500;
+    letter-spacing: -0.06em;
+    color: rgba(196, 196, 196, 0.6);
+    text-align: center;
+    text-wrap: nowrap;
+  }
+
+  .research-topic-title {
+    margin: 0 0 0.8rem;
+    line-height: 1.35;
+  }
+
+  h4.research-topic-title {
+    font-size: 1.35rem;
+  }
+
+  .driving-question {
+    margin: 0;
+    padding-left: 0.85rem;
+    border-left: 2px solid var(--global-theme-color);
+    font-size: 1.025rem;
+    font-weight: 400;
+    line-height: 1.65;
+  }
+}
+
+.research-direction {
+  padding: 1.5rem 0 0.5rem;
+
+  + .research-direction {
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .project-description,
+  .project-publications {
+    margin-left: 0;
+  }
+
+  .project-description p {
+    font-size: 0.96rem;
+    line-height: 1.75;
+    margin-bottom: 0.9rem;
+    text-wrap: pretty;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .research-topic-heading {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: 1rem;
+
+    .driving-question-label {
+      font-size: 3.5rem;
+    }
+
+    h4.research-topic-title {
+      font-size: 1.25rem;
+    }
+
+    .driving-question {
+      font-size: 1rem;
+    }
+  }
+
+  .research-direction {
+    padding-top: 1.25rem;
+
+    .project-description,
+    .project-publications {
+      margin-left: 0;
+    }
+  }
 }
